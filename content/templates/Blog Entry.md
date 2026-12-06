@@ -6,7 +6,7 @@ const slug = title
   .replace(/[^a-z0-9]+/g, "-")
   .replace(/^-+|-+$/g, "");
 // Move the note into the Quartz-published content folder ("website").
-await tp.file.move("/website/" + slug);
+await tp.file.move("/drafts/" + slug);
 -%>
 ---
 title: <% title %>
