@@ -7,6 +7,8 @@ event-date: 6.10.2026 - 8.10.2026
 tags:
   - blog
 draft: false
+aliases:
+  - golden-week-bike-trip
 ---
 # Golden Week by Bike: Nanjing, Jurong, Zhenjiang
 

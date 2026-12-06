@@ -7,6 +7,8 @@ event-date: 19.8.2026
 tags:
   - blog
 draft: false
+aliases:
+  - exploring-nanjing-with-our-beijing-friends
 ---
 2 days after our arrival in Nanjing, [[Iven]] and I felt rested enough to leave the area of our hotel, which until then we hadn't really had to do. We stayed in a hotel on top of a huge mall. The hotel was within a ~30 stories tall building. Yet, the hotel was only on the 10th floor.
 The hotel itself was okay, however, for the price, it was pretty good. A week cost 60 euros per person.

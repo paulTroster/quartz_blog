@@ -7,6 +7,8 @@ event-date: 16.8.2026
 tags:
   - blog
 draft: false
+aliases:
+  - arrival
 ---
 On the 16th of August the journey started. A date that had been prevalent in my mind for a long time, as this would be the day when a new chapter of my life started.
 12:30 my mum drove me to the train station to Stuttgart. At around 16 o'clock I arrived at the airport in Frankfurt, roughly 4 hours before my flight left. Already waiting for me there was [[Iven]].

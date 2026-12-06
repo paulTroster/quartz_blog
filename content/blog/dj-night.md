@@ -7,6 +7,8 @@ event-date: 26.9.2026
 tags:
   - blog
 draft: false
+aliases:
+  - dj-night
 ---
 This blogpost will tell the story of how I got to play my first DJ set in a small bar in [[Nanjing]].
 But before we get into what, when, where and how this happened I have to introduce a new friend of mine: [[Lukas]]!

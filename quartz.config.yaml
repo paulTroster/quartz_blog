@@ -254,7 +254,6 @@ plugins:
         - description
         - event-date
         - tags
-        - aliases
       excludedProperties: []
       hidePropertiesView: false
       delimiters: ---
