@@ -5,7 +5,6 @@ created: 2026-06-13
 tags:
   - blog
   - preChina
-  - China
 draft: true
 ---
 A few pictures I made over the last few days to check how well this works with quartz.

@@ -252,6 +252,7 @@ plugins:
       includeAll: false
       includedProperties:
         - description
+        - event-date
         - tags
         - aliases
       excludedProperties: []

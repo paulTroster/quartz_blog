@@ -2,7 +2,8 @@
 title: Exploring Nanjing with our Beijing Friends
 description:
 created: 2026-08-29
-published: 2026-08-19
+published: 2026-09-05
+event-date: 19.8.2026
 tags:
   - blog
 draft: false

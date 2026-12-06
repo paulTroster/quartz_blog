@@ -2,10 +2,10 @@
 title: arrival
 description:
 created: 2026-08-18
-published: 2026-08-16
+published: 2026-09-05
+event-date: 16.8.2026
 tags:
   - blog
-  - China
 draft: false
 ---
 On the 16th of August the journey started. A date that had been prevalent in my mind for a long time, as this would be the day when a new chapter of my life started.
