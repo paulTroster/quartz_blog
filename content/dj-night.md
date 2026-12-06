@@ -2,6 +2,7 @@
 title: DJ Night
 description:
 created: 2026-12-06
+published: 2026-12-06
 event-date: 26.9.2026
 tags:
   - blog

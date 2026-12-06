@@ -2,6 +2,7 @@
 title: Golden Week Bike Trip
 description:
 created: 2026-10-13
+published: 2026-11-29
 event-date: 6.10.2026 - 8.10.2026
 tags:
   - blog
