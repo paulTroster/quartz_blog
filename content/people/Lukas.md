@@ -1,7 +1,7 @@
 ---
 tags:
   - person
-unlisted: true
+unlisted: false
 ---
 A friend of mine from Hamburg, studying in Göttingen. We met on the day we moved into the dorm and quickly found out that we both DJ, which is how we ended up playing a set together in Nanjing.
 

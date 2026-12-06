@@ -1,7 +1,7 @@
 ---
 tags:
   - person
-unlisted: true
+unlisted: false
 ---
 Half French, half German (French mother, German dad), from Paris and studying in Lille, a university city in the north of France. He's also in China for one year!
 

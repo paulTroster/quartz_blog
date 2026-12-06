@@ -1,7 +1,7 @@
 ---
 tags:
   - person
-unlisted: true
+unlisted: false
 ---
 Friends that [[Iven]] and I made on our flight from Beijing to Nanjing.
 
