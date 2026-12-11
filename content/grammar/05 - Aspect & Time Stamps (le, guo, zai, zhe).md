@@ -2,9 +2,6 @@
 unlisted: false
 comments: false
 ---
-
-Grammar review notes for the final exam of our Chinese course. They cover lessons 1 to 17 of *Developing Chinese* (发展汉语), Elementary Comprehensive Course 1 (2nd edition, Beijing Language and Culture University Press), plus the grammar taught in our speaking course. Everything follows the way our textbook and teachers present it, so in the exam write what they taught. Labels like L13 name the textbook lesson; "Speaking" marks grammar from the speaking course.
-
 Chinese verbs don't conjugate for tense. Instead, **aspect stamps** indicate whether an event is completed, a life experience, running right now, or frozen in a pose:
 
 | Stamp             | Position                   | Core picture              | Negation                        | Example          |

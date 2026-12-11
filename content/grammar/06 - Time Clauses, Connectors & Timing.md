@@ -2,9 +2,6 @@
 unlisted: false
 comments: false
 ---
-
-Grammar review notes for the final exam of our Chinese course. They cover lessons 1 to 17 of *Developing Chinese* (发展汉语), Elementary Comprehensive Course 1 (2nd edition, Beijing Language and Culture University Press), plus the grammar taught in our speaking course. Everything follows the way our textbook and teachers present it, so in the exam write what they taught. Labels like L13 name the textbook lesson; "Speaking" marks grammar from the speaking course.
-
 ## Time frames: ……的时候 / ……以前 / ……以后 (之后) (L9, Speaking)
 
 One pattern covers **during**, **before**, and **after**. The key difference from English and German: **the event comes first, and the time word closes it at the end** (opposite of German "wenn...", "bevor...", "nachdem...").

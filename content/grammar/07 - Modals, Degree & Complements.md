@@ -2,9 +2,6 @@
 unlisted: false
 comments: false
 ---
-
-Grammar review notes for the final exam of our Chinese course. They cover lessons 1 to 17 of *Developing Chinese* (发展汉语), Elementary Comprehensive Course 1 (2nd edition, Beijing Language and Culture University Press), plus the grammar taught in our speaking course. Everything follows the way our textbook and teachers present it, so in the exam write what they taught. Labels like L13 name the textbook lesson; "Speaking" marks grammar from the speaking course.
-
 ## Modal verbs: 想 / 要 / 会 / 能 / 可以 / 得 / 应该 (L6, L15, L16, Speaking)
 
 All modal verbs sit **right before the main verb** (after adverbs like 也 / 一般). They can also answer a yes/no question on their own (`你会开车吗？ → 会。`).
